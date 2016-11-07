@@ -7,19 +7,33 @@
 # Глоссарий
 
 option - опция
+
 instance - инстанс
+
 observe - наблюдение
+
 watch - слежение
+
 mount - монтирование
+
 rendering - рендер (не рендеринг)
+
 rerendering - перерендер (не ререндер)
+
 hook - хук
+
 virtual DOM - виртуальный DOM
+
 asset - ресурс (в значении "компонент, фильтр или директива")
+
 custom - собственный или пользовательский в зависимости от контекста
+
 mixin - миксин
+
 distributuion with slots - распространение слотами (не "через слоты")
+
 value accessible in `foo.bar` - значение в foo.bar (не "как" foo.bar и не "через" foo.bar)
+
 binding - связывание
 event listener - подписчик на событие
 listen (to an event) - подписаться (на событие)
